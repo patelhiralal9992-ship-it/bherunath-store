@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bherunath Store</title>
+</head>
+<body>
+  <h1>Welcome to Bherunath Store</h1>
+  <p>Yaha aapko sabhi kirana saman aur daily use items milenge.</p>
+
+  <h2>Available Items</h2>
+  <ul>
+    <li>Sugar - ₹50/kg</li>
+    <li>Toothpaste - ₹10, ₹20</li>
+    <li>Ice Cream - ₹10, ₹20, ₹30</li>
+  </ul>
+
+  <footer>
+    <p>Contact: 1234567890 | Address: Near Main Market</p>
+  </footer>
+</body>
+</html>
