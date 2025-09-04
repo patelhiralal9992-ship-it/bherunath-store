@@ -1,23 +1,106 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bherunath Store</title>
+  <title>Bherunath Dairy & General Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 5px 0;
+    }
+    header p {
+      margin: 2px 0;
+    }
+    .container {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c3e50;
+      border-bottom: 2px solid #2c3e50;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+    th {
+      background: #2c3e50;
+      color: white;
+    }
+    tr:nth-child(even) {
+      background: #f2f2f2;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
 </head>
 <body>
-  <h1>Welcome to Bherunath Store</h1>
-  <p>Yaha aapko sabhi kirana saman aur daily use items milenge.</p>
 
-  <h2>Available Items</h2>
-  <ul>
-    <li>Sugar - ₹50/kg</li>
-    <li>Toothpaste - ₹10, ₹20</li>
-    <li>Ice Cream - ₹10, ₹20, ₹30</li>
-  </ul>
+  <header>
+    <h1>🛒 Bherunath Dairy & General Store</h1>
+    <p>📍 Ambagarh, Swaroop Sagar, Udaipur</p>
+    <p>📞 Contact: 7426928321</p>
+    <p>⏰ Timing: Morning 7 AM - Night 10:30 PM</p>
+  </header>
+
+  <div class="container">
+    <h2>🧴 Dairy & General Products</h2>
+    <table>
+      <tr>
+        <th>क्रमांक</th>
+        <th>आइटम</th>
+        <th>रेट (₹)</th>
+      </tr>
+      <tr><td>1</td><td>दूध (Milk)</td><td>50</td></tr>
+      <tr><td>2</td><td>दही (Curd)</td><td>40</td></tr>
+      <tr><td>3</td><td>घी (Ghee)</td><td>200</td></tr>
+      <tr><td>4</td><td>पनीर (Paneer)</td><td>60</td></tr>
+      <tr><td>5</td><td>मटर (Matar)</td><td>60</td></tr>
+      <tr><td>6</td><td>चीनी (Sugar)</td><td>50</td></tr>
+      <tr><td>7</td><td>टूथपेस्ट छोटा</td><td>10</td></tr>
+      <tr><td>8</td><td>टूथपेस्ट बड़ा</td><td>20</td></tr>
+      <tr><td>9</td><td>आइसक्रीम (छोटी)</td><td>10</td></tr>
+      <tr><td>10</td><td>आइसक्रीम (मीडियम)</td><td>20</td></tr>
+      <tr><td>11</td><td>आइसक्रीम (बड़ी)</td><td>30</td></tr>
+      <tr><td>12</td><td>आटा (Wheat Flour)</td><td>—</td></tr>
+      <tr><td>13</td><td>चावल (Rice)</td><td>—</td></tr>
+      <tr><td>14</td><td>तेल (Oil)</td><td>—</td></tr>
+      <tr><td>15</td><td>चाय पत्ती (Tea)</td><td>—</td></tr>
+      <tr><td>16</td><td>नमक (Salt)</td><td>—</td></tr>
+    </table>
+  </div>
 
   <footer>
-    <p>Contact: 1234567890 | Address: Near Main Market</p>
+    <p>© 2025 Bherunath Dairy & General Store | All Rights Reserved</p>
   </footer>
+
 </body>
 </html>
